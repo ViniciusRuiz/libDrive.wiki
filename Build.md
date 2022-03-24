@@ -1,0 +1,36 @@
+You can either create a build locally, or create a build using GitHub actions.
+
+Building with GitHub actions
+Prerequisites
+A GitHub account
+A forked libDrive/libDrive repository
+A GitHub personal access token
+Create the personal access token: https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
+Give permissions for repo (and admin:org if the repo is in an org not in your personal account)
+Once you've forked the repository, follow these steps:
+
+Setting up the workflow
+Go to the secrets page of the repo (e.g. https://github.com/USERNAME/libDrive/settings/secrets/actions)
+Add the following from the prerequisites:
+PAT: the GitHub personal access token
+Running the workflow
+Go to the actions page on the forked repository (e.g. https://github.com/USERNAME/libDrive/actions)
+Click the Release workflow
+Then find the Run workflow button and click it
+Fill in the fields, or use the default values if you only want to create a build from commits on the main libDrive repo branch
+Press Run workflow, it'll take some time, but when it finishes, you can find the build in the releases tab of your forked repositry (e.g. https://github.com/USERNAME/libDrive/releases)
+Building locally
+Prerequisites
+Git Bash
+NodeJS
+Yarn
+To make a development build of libDrive's server locally, follow these steps:
+
+Clone the libDrive server repository with git clone https://github.com/libDrive/server.git
+Clone the libDrive web repository with git clone https://github.com/libDrive/web.git
+Open a terminal in the cloned web folder
+Run the following:
+yarn install
+yarn run build
+Copy the generated /build folder into the root of the cloned server folder
+Done!
